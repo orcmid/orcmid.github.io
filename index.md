@@ -1,4 +1,4 @@
-<!-- index.md 0.1.16                UTF-8                         2025-06-12
+<!-- index.md 0.2.0                 UTF-8                         2025-12-19
      ----1----|----2----|----3----|----4----|----5----|----6----|----7----|--*
      -->
 <table border="0" width="100%">
@@ -21,15 +21,15 @@
       <b><code><a href="./" target="top">orcmid.github.io</a>&gt;
       </code></b>
       <br /><br />
-      <a href="https://clustrmaps.com/site/1bw9w" title="Visit tracker">
-            <img src="//www.clustrmaps.com/map_v2.png?d=3-2eQV4fOuelVHp_YtztZ0hl9Uj4ei9zLKw_nRgCgyM&cl=ffffff" />
-      </a>
+      <strong><big>NOTICE: Previous web-site hosting and domain names have been retired.
+                  Consolidation is underway here on <tt>orcmid.github.io</tt>.  Meanwhile,
+                  many URLs and cross-references may fail.</big></strong>
       <br /><br />
       <b><code>
          <a href="index.html" target="_top">index.html</a>&gt;</code></b>
       <br />
       <small><small>
-        0.1.16 2025-06-12T21:21Z<!-- MAINTAIN THIS MANUALLY -->
+        0.2.0 2026-12-19T23:10Z<!-- MAINTAIN THIS MANUALLY -->
       </small></small>
       </td>
   </tr>
@@ -98,6 +98,7 @@ from time to time.  For any security concerns, consult the
 </table>
 <!--
 
+      0.2.0  2026-12-19T23:12Z Adding warning about web site and URL changes
       0.1.16 2025-06-12T21:21Z Touch up footer text
       0.1.15 2024-09-28T20:46Z Correct Policy link and name
       0.1.14 2024-09-28T16:01Z Add Security Policy link
