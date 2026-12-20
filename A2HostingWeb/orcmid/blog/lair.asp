@@ -46,8 +46,8 @@
       <code><a target="_top" href="./">blog</a>&gt;</code></b></p>
       <p align="right"><b><code><a href="lair.asp" target="_top">lair</a>&gt;</code></b><br>
       <small><small><!--webbot bot="Timestamp" S-Type="EDITED"
-      S-Format="%Y-%m-%d" startspan -->2008-08-28<!--webbot bot="Timestamp" endspan i-checksum="12548" --> 
-      -<!--webbot bot="Timestamp" S-Type="EDITED" S-Format="%H:%M %Z" startspan -->17:27 -0700<!--webbot bot="Timestamp" endspan i-checksum="12062" --> 
+      S-Format="%Y-%m-%d" startspan -->2026-04-13<!--webbot bot="Timestamp" endspan i-checksum="12273" --> 
+      -<!--webbot bot="Timestamp" S-Type="EDITED" S-Format="%H:%M %Z" startspan -->13:02 -0700<!--webbot bot="Timestamp" endspan i-checksum="11958" --> 
       </small></small></p>
       </td>
     

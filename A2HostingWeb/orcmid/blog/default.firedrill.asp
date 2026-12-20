@@ -42,8 +42,8 @@
       <p align="right"><b><code><a href="http://miser-theory.info/construction/C000010B.htm" target="_top">C000010B</a>&gt;</code></b><br>
       <a href="#0.00" target="_self">
       <small><small>
-      0.00</a> 2010-05-29
-      -13:00 -0700</small></small></p>
+      0.00</a> 2026-04-13
+      -13:02 -0700</small></small></p>
       </td>
     
   </tr>
@@ -117,12 +117,12 @@ determines better status and temporary repairs.&nbsp;&nbsp;<br>
     <td width="37%">
       <p align="right"><font size="-2">created 2004-08-28-22:19 -0700 (pdt) by <a href="../construction/orcmid.htm" target="_self">orcmid</a><br>
       <em>$$Author: Orcmid $<br>
-      $$Date: 26-03-22 14:08 $<br>
-      $$Revision: 82 $</em></font></p>
+      $$Date: 26-03-22 14:17 $<br>
+      $$Revision: 28 $</em></font></p>
     </td>
   </tr>
 </table>
-<!--webbot bot="Include" endspan i-checksum="45469" -->
+<!--webbot bot="Include" endspan i-checksum="45146" -->
 
 </body>
 </html>
